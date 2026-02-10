@@ -9,6 +9,7 @@
 /* Begin PBXBuildFile section */
 		AA000001 /* KeepAwakeApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000002 /* KeepAwakeApp.swift */; };
 		AA000003 /* PowerManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000004 /* PowerManager.swift */; };
+		AA000007 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = AA000008 /* Assets.xcassets */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -16,6 +17,7 @@
 		AA000004 /* PowerManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PowerManager.swift; sourceTree = "<group>"; };
 		AA000005 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
 		AA000006 /* KeepAwake.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = KeepAwake.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		AA000008 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -42,6 +44,7 @@
 			children = (
 				AA000002 /* KeepAwakeApp.swift */,
 				AA000004 /* PowerManager.swift */,
+				AA000008 /* Assets.xcassets */,
 				AA000005 /* Info.plist */,
 			);
 			path = KeepAwake;
@@ -64,6 +67,7 @@
 			buildPhases = (
 				AA000031 /* Sources */,
 				AA000010 /* Frameworks */,
+				AA000032 /* Resources */,
 			);
 			buildRules = (
 			);
@@ -113,6 +117,17 @@
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXSourcesBuildPhase section */
+
+/* Begin PBXResourcesBuildPhase section */
+		AA000032 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AA000007 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
 
 /* Begin XCBuildConfiguration section */
 		AA000060 /* Debug */ = {
