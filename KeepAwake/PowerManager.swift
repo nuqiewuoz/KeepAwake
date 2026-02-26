@@ -6,6 +6,10 @@ final class PowerManager {
     private(set) var isEnabled = false
     private var assertionID: IOPMAssertionID = 0
 
+    init() {
+        enable()
+    }
+
     func toggle() {
         if isEnabled { disable() } else { enable() }
     }
